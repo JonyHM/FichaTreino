@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		BEB59B09304773C300235A20 /* TreinoPerfil in Frameworks */ = {isa = PBXBuildFile; productRef = BEB59B08304773C300235A20 /* TreinoPerfil */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		BEDC7D2130266A08004B2E41 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +56,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				BEB59B09304773C300235A20 /* TreinoPerfil in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -72,12 +77,20 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		BEB59B07304773C300235A20 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		BEDC7D0530266A05004B2E41 = {
 			isa = PBXGroup;
 			children = (
 				BEDC7D1030266A05004B2E41 /* FichaTreino */,
 				BEDC7D2330266A08004B2E41 /* FichaTreinoTests */,
 				BEDC7D2D30266A08004B2E41 /* FichaTreinoUITests */,
+				BEB59B07304773C300235A20 /* Frameworks */,
 				BEDC7D0F30266A05004B2E41 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -112,6 +125,7 @@
 			);
 			name = FichaTreino;
 			packageProductDependencies = (
+				BEB59B08304773C300235A20 /* TreinoPerfil */,
 			);
 			productName = FichaTreino;
 			productReference = BEDC7D0E30266A05004B2E41 /* FichaTreino.app */;
@@ -195,6 +209,9 @@
 			);
 			mainGroup = BEDC7D0530266A05004B2E41;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				BEB59B063047727C00235A20 /* XCLocalSwiftPackageReference "TreinoPerfil" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = BEDC7D0F30266A05004B2E41 /* Products */;
 			projectDirPath = "";
@@ -580,6 +597,21 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		BEB59B063047727C00235A20 /* XCLocalSwiftPackageReference "TreinoPerfil" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = TreinoPerfil;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		BEB59B08304773C300235A20 /* TreinoPerfil */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BEB59B063047727C00235A20 /* XCLocalSwiftPackageReference "TreinoPerfil" */;
+			productName = TreinoPerfil;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = BEDC7D0630266A05004B2E41 /* Project object */;
 }
